@@ -1,2 +1,5 @@
 data/
 venv/
+STEP_BY_STEP.md
+DOCKER_FIXES.md
+load_data.py
